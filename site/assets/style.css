@@ -13,6 +13,8 @@
   --pickle: #ff5fa2;
   --badminton: #a78bfa;
   --tabletennis: #34d399;
+  --squash: #ffb347;
+  --volleyball: #80acff;
   --hint: #ffb020;
   --radius: 14px;
   --radius-lg: 24px;
@@ -67,6 +69,21 @@ h1 em { font-style: normal; color: var(--brand); }
 .btn-primary:hover { background: #ff8a4a; color: #0b0c0f; }
 .btn-ghost { border: 1px solid var(--surface-2); color: var(--text); }
 .btn-ghost:hover { background: var(--surface); color: var(--text); }
+
+/* Vorschau auf die Testversion */
+.preview-link { margin: 18px 0 0; color: var(--text-2); font-size: 15px; }
+.preview-link a { display: block; width: fit-content; color: var(--text); font-weight: 600; text-decoration-color: var(--brand); }
+.preview-link a:hover { color: var(--brand); }
+.preview { scroll-margin-top: 64px; border-bottom: 1px solid var(--surface-2); }
+.preview h3 { margin: 0 0 8px; font-size: 21px; line-height: 1.3; }
+.preview article p { margin: 0; color: var(--text-2); }
+.sport-squash { color: var(--squash); }
+.sport-volleyball { color: var(--volleyball); }
+.sport-padel { color: var(--padel); }
+.preview .grid { gap: 24px 32px; }
+@media (max-width: 900px) {
+  .preview .grid { grid-template-columns: 1fr; }
+}
 
 /* Originalansichten aus Google Play */
 .devices { position: relative; width: min(100%, 410px); margin-inline: auto; }

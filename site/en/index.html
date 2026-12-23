@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Advantly – Racket score keeper for Android and Wear OS</title>
-  <meta name="description" content="Score tennis, padel, pickleball, badminton and table tennis on your Android phone or Wear OS watch. Invite friends to follow live and share your result.">
+  <title>Advantly – Scorekeeper for Android and Wear OS</title>
+  <meta name="description" content="Score tennis, padel, pickleball, badminton and table tennis on your phone and watch. The test version adds squash, volleyball and padel singles.">
   <meta name="theme-color" content="#0b0c0f">
   <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="de" href="https://advantly.eu/">
   <link rel="alternate" hreflang="en" href="https://advantly.eu/en/">
-  <meta property="og:title" content="Advantly – Racket score keeper for Android and Wear OS">
-  <meta property="og:description" content="Score tennis, padel, pickleball, badminton and table tennis on your Android phone or Wear OS watch. Invite friends to follow live and share your result.">
+  <meta property="og:title" content="Advantly – Scorekeeper for Android and Wear OS">
+  <meta property="og:description" content="Score tennis, padel, pickleball, badminton and table tennis on your phone and watch. The test version adds squash, volleyball and padel singles.">
   <meta property="og:url" content="https://advantly.eu/en/">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=sports">
 </head>
 <body>
   <header class="top">
@@ -33,7 +33,7 @@
           <span class="badge">Android &amp; Wear OS</span>
           <h1>Every point counts.<br><em>On your wrist and your phone.</em></h1>
           <p class="lead">Who serves next? Is it set point? A glance tells you. Keep score on your watch or phone and let friends follow the match live.</p>
-          <div class="sports" aria-label="Sports">
+          <div class="sports" role="group" aria-label="Sports in the Google Play version">
             <span class="chip"><i style="background:var(--tennis)"></i>Tennis</span>
             <span class="chip"><i style="background:var(--padel)"></i>Padel</span>
             <span class="chip"><i style="background:var(--pickle)"></i>Pickleball</span>
@@ -41,11 +41,30 @@
             <span class="chip"><i style="background:var(--tabletennis)"></i>Table tennis</span>
           </div>
           <div class="cta"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=eu.advantly&amp;hl=en">Get it free on Google Play</a></div>
+          <p class="preview-link">In the test version <a href="#preview">Squash, volleyball and padel singles<span aria-hidden="true"> ↓</span></a></p>
         </div>
         <div class="devices">
-          <img class="phone" src="../assets/phone-en.webp" width="540" height="960" alt="Choosing one of five sports on an Android phone">
+          <img class="phone" src="../assets/phone-en.webp" width="540" height="960" alt="Sport selection in the Google Play version of Advantly">
           <img class="watch" src="../assets/watch-en.webp" width="454" height="454" alt="Wear OS showing score, heart rate and steps">
         </div>
+      </div>
+    </section>
+    <section class="wrap preview" id="preview" aria-labelledby="preview-title">
+      <h2 id="preview-title">New in the test version</h2>
+      <p class="sub">These three additions are not yet available in the Google Play version.</p>
+      <div class="grid">
+        <article>
+          <h3 class="sport-squash">Squash</h3>
+          <p>Choose best of one, three or five games for singles. Each game goes to 11 points. At 10–10, keep playing until one player leads by two. The winner of each rally serves next.</p>
+        </article>
+        <article>
+          <h3 class="sport-volleyball">Volleyball</h3>
+          <p>All you need are two team names. No player list is required. Play each set to 25 and the deciding set to 15. A team needs a two-point lead to win a set.</p>
+        </article>
+        <article>
+          <h3 class="sport-padel">Padel singles</h3>
+          <p>Just the two of you? Choose Singles when you start a match to play one on one. Doubles remains the default for two on two.</p>
+        </article>
       </div>
     </section>
     <section id="features" class="wrap">

@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Advantly – Racketsport zählen auf Android und Wear OS</title>
-  <meta name="description" content="Zähle Tennis, Padel, Pickleball, Badminton und Tischtennis auf deinem Android-Handy oder deiner Wear OS-Uhr. Lade Freunde zum Zuschauen ein und teile dein Ergebnis.">
+  <title>Advantly – Spielstände auf Android und Wear OS zählen</title>
+  <meta name="description" content="Zähle Tennis, Padel, Pickleball, Badminton und Tischtennis auf Handy und Uhr. In der Testversion kommen Squash, Volleyball und Padel-Einzel dazu.">
   <meta name="theme-color" content="#0b0c0f">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="en" href="https://advantly.eu/en/">
   <link rel="alternate" hreflang="de" href="https://advantly.eu/">
-  <meta property="og:title" content="Advantly – Racketsport zählen auf Android und Wear OS">
-  <meta property="og:description" content="Zähle Tennis, Padel, Pickleball, Badminton und Tischtennis auf deinem Android-Handy oder deiner Wear OS-Uhr. Lade Freunde zum Zuschauen ein und teile dein Ergebnis.">
+  <meta property="og:title" content="Advantly – Spielstände auf Android und Wear OS zählen">
+  <meta property="og:description" content="Zähle Tennis, Padel, Pickleball, Badminton und Tischtennis auf Handy und Uhr. In der Testversion kommen Squash, Volleyball und Padel-Einzel dazu.">
   <meta property="og:url" content="https://advantly.eu/">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=sports">
 </head>
 <body>
   <header class="top">
@@ -33,7 +33,7 @@
           <span class="badge">Android &amp; Wear OS</span>
           <h1>Jeder Punkt zählt.<br><em>Am Handgelenk und auf dem Handy.</em></h1>
           <p class="lead">Wer hat Aufschlag? Ist das schon Satzball? Ein Blick genügt. Zähle auf deiner Uhr oder deinem Handy und lass Freunde live mitfiebern.</p>
-          <div class="sports" aria-label="Sportarten">
+          <div class="sports" role="group" aria-label="Sportarten bei Google Play">
             <span class="chip"><i style="background:var(--tennis)"></i>Tennis</span>
             <span class="chip"><i style="background:var(--padel)"></i>Padel</span>
             <span class="chip"><i style="background:var(--pickle)"></i>Pickleball</span>
@@ -41,11 +41,30 @@
             <span class="chip"><i style="background:var(--tabletennis)"></i>Tischtennis</span>
           </div>
           <div class="cta"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=eu.advantly&amp;hl=de">Kostenlos bei Google Play</a></div>
+          <p class="preview-link">In der Testversion <a href="#testversion">Squash, Volleyball und Padel-Einzel<span aria-hidden="true"> ↓</span></a></p>
         </div>
         <div class="devices">
-          <img class="phone" src="assets/phone-de.webp" width="540" height="960" alt="Auswahl der fünf Sportarten auf dem Android-Handy">
+          <img class="phone" src="assets/phone-de.webp" width="540" height="960" alt="Sportauswahl in der Google-Play-Version von Advantly">
           <img class="watch" src="assets/watch-de.webp" width="454" height="454" alt="Wear OS mit Spielstand, Puls und Schritten">
         </div>
+      </div>
+    </section>
+    <section class="wrap preview" id="testversion" aria-labelledby="preview-title">
+      <h2 id="preview-title">Neu in der Testversion</h2>
+      <p class="sub">Die Version bei Google Play enthält diese Spielmodi noch nicht.</p>
+      <div class="grid">
+        <article>
+          <h3 class="sport-squash">Squash</h3>
+          <p>Wählt im Einzel einen, zwei oder drei Gewinnsätze. Jeder Satz geht bis 11 Punkte. Bei 10:10 spielt ihr weiter, bis jemand zwei Punkte Vorsprung hat. Wer den Ballwechsel gewinnt, schlägt als Nächstes auf.</p>
+        </article>
+        <article>
+          <h3 class="sport-volleyball">Volleyball</h3>
+          <p>Zwei Teamnamen reichen aus. Eine Spielerliste brauchst du nicht. Die Sätze gehen bis 25, der Entscheidungssatz bis 15. Für den Satzgewinn braucht ihr zwei Punkte Vorsprung.</p>
+        </article>
+        <article>
+          <h3 class="sport-padel">Padel-Einzel</h3>
+          <p>Ihr seid zu zweit? Wählt „Einzel“ und spielt 1 gegen 1. Für vier Personen bleibt „Doppel“ voreingestellt.</p>
+        </article>
       </div>
     </section>
     <section id="funktionen" class="wrap">
